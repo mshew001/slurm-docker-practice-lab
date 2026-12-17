@@ -1,0 +1,43 @@
+# Basic 3-node Slurm lab: slurmctld + compute1..compute3
+#   docker compose up -d --build
+#   docker compose exec slurmctld bash
+#   docker compose down
+
+name: slurm-docker-practice-lab
+
+x-node: &node
+  build: .
+  image: slurm-docker-practice-lab:1.0
+  volumes:
+    - ./config:/opt/slurm-lab/config:ro
+    - munge-key:/munge-key
+  networks: [labnet]
+
+services:
+  slurmctld:
+    <<: *node
+    hostname: slurmctld
+    environment:
+      SLURM_LAB_ROLE: slurmctld
+
+  compute1: &compute
+    <<: *node
+    hostname: compute1
+    environment:
+      SLURM_LAB_ROLE: slurmd
+    depends_on:
+      - slurmctld
+
+  compute2:
+    <<: *compute
+    hostname: compute2
+
+  compute3:
+    <<: *compute
+    hostname: compute3
+
+volumes:
+  munge-key:
+
+networks:
+  labnet:
