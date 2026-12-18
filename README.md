@@ -75,3 +75,11 @@ If you want more than the basics, the full **Slurm Practice Lab + New HPC Admin 
 ## License
 
 MIT. See [LICENSE](LICENSE). Slurm is developed by SchedMD LLC; this project is independent and not affiliated with SchedMD.
+
+## More Free HPC & AI Infra Starters
+
+Other free HPC and AI infra starters from me on GitHub:
+- [hpc-ai-infra-interview-prep](https://github.com/mshew001/hpc-ai-infra-interview-prep): 25 HPC, Slurm and GPU interview questions with full answers
+- [gpu-cluster-health-check](https://github.com/mshew001/gpu-cluster-health-check): GPU node quick check, top-10 Xid cheat sheet and starter Prometheus alerts
+- [private-ai-server-starter](https://github.com/mshew001/private-ai-server-starter): self-hosted Ollama + Open WebUI starter, GPU preflight script and VRAM cheat sheet
+All four full kits are in the [Complete HPC, GPU & Private AI Infrastructure Bundle](https://mshew001.gumroad.com/l/vilpea) for $89 ($136 if bought separately).
