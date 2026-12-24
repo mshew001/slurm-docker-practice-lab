@@ -2,6 +2,8 @@
 
 A small, free **3-node Slurm cluster** that runs on your laptop with Docker Compose. I put it together for people who want to learn `sinfo`, `srun`, `sbatch`, `squeue` and basic node administration but don't have a real HPC cluster to practice on.
 
+![Slurm Practice Lab terminal demo](assets/demo.gif)
+
 ```
                  docker compose (private network)
         ┌────────────────────────────────────────────┐
